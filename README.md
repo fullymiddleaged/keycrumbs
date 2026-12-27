@@ -2,9 +2,9 @@
 
 A single-file Python script to find API keys and passwords left behind by AI coding tools.
 
-Tools like Claude Code, Codex, Cursor, and Gemini CLI keep local records of your sessions—what you typed, which files they opened, and the output of commands they ran. If a secret passed through any of those, it may still be sitting on disk in plain text.
+Tools like Claude Code, Codex, Cursor, and Gemini CLI keep local records of almost everything. If a secret passed through, it may still be sitting on disk in plain text somewhere. This tool finds them and tells you which secrets (if any) you should rotate.
 
-`keycrumbs.py` is small enough to read through before you run it. It's strictly read-only (it won't modify, create, or delete anything), completely offline (no network code, no subprocesses), and has no third-party dependencies. All you need is Python 3.8 or later—though Python 3.14+ is worth using if you run Codex (see [Limitations](#limitations)). Any matches are masked in the output so at most the last four characters of a key are shown.
+`keycrumbs.py` is strictly read-only (it won't modify, create, or delete anything), completely offline (no network code, no subprocesses), and has no third-party dependencies. All you need is Python 3.8 or later, although Python 3.14+ is worth using if you run Codex (see [Limitations](#limitations)). Any matches are masked in the output so at most the last four characters of a key are shown.
 
 ## Usage
 
